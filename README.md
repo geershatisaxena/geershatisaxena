@@ -1,424 +1,301 @@
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=220&section=header&text=Hi%20There%2C%20I'm%20Geershati%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Python%20Developer&descAlignY=58&descSize=18" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:6C63FF,100:00C9A7&height=220&section=header&text=Hi%20There%2C%20I'm%20Geershati%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Python%20Developer&descAlignY=58&descSize=18" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:6C63FF,100:00C9A7&height=220&section=header&text=Hi%20There%2C%20I'm%20Geershati%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Python%20Developer&descAlignY=58&descSize=18" alt="Header banner" />
-</picture>
+<a id="readme-top"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=600&color=59D9C6&center=true&vCenter=true&width=700&lines=BCA+Graduate+%7C+Data+Science+%26+AI+Enthusiast;Currently+Pursuing+MCA+in+Data+Science;Building+intelligent+systems+from+raw+data;Exploring+Deep+Learning+%26+Neural+Architectures;Open+to+collaborations+%26+internships+%F0%9F%A4%9D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=600&color=5B4FE0&center=true&vCenter=true&width=700&lines=BCA+Graduate+%7C+Data+Science+%26+AI+Enthusiast;Currently+Pursuing+MCA+in+Data+Science;Building+intelligent+systems+from+raw+data;Exploring+Deep+Learning+%26+Neural+Architectures;Open+to+collaborations+%26+internships+%F0%9F%A4%9D" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=600&color=5B4FE0&center=true&vCenter=true&width=700&lines=BCA+Graduate+%7C+Data+Science+%26+AI+Enthusiast;Currently+Pursuing+MCA+in+Data+Science;Building+intelligent+systems+from+raw+data;Exploring+Deep+Learning+%26+Neural+Architectures;Open+to+collaborations+%26+internships+%F0%9F%A4%9D" alt="Typing SVG" />
-</picture>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,35:2D0A4E,70:7C3AED,100:FF2E97&height=240&section=header&text=GEERSHATI%20SAXENA&fontSize=50&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Data%20Science%20%7C%20Analytics%20%7C%20AI&descSize=18&descAlignY=58" width="100%" alt="Animated banner with the name Geershati Saxena" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F0FF&background=0B0F1A&center=true&vCenter=true&width=720&height=54&lines=MCA+Student+%7C+Data+Science;Data+Science+Enthusiast;Aspiring+Data+Analyst;Python+Developer" alt="Typing animation: MCA Student, Data Science Enthusiast, Aspiring Data Analyst, Python Developer" />
 
 <br/>
 
-<a href="https://geershatisaxena.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio badge" /></a>
-<a href="https://www.linkedin.com/in/geershati-saxena-8b915b306/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" /></a>
-<a href="mailto:geershatisaxena110@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-00A88B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email badge" /></a>
-<a href="https://leetcode.com/u/geershati_saxena/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode badge" /></a>
+<a href="https://geershatisaxena.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0F1A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/geershati-saxena-8b915b306/"><img src="https://img.shields.io/badge/LinkedIn-0B0F1A?style=for-the-badge&logo=linkedin&logoColor=7C3AED" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/geershati_saxena/"><img src="https://img.shields.io/badge/LeetCode-0B0F1A?style=for-the-badge&logo=leetcode&logoColor=FF2E97" alt="LeetCode" /></a>
+<a href="mailto:geershatisaxena110@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F1A?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" /></a>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=geershatisaxena&label=Profile+Views&color=6C63FF&style=for-the-badge" alt="Profile views" />
+<sub>
+<a href="#about">About</a> &nbsp;/&nbsp;
+<a href="#github-insights-dashboard">GitHub Insights</a> &nbsp;/&nbsp;
+<a href="#most-used-languages">Languages</a> &nbsp;/&nbsp;
+<a href="#leetcode-dashboard">LeetCode</a> &nbsp;/&nbsp;
+<a href="#tech-stack">Tech Stack</a> &nbsp;/&nbsp;
+<a href="#featured-projects">Projects</a> &nbsp;/&nbsp;
+<a href="#contribution-activity">Activity</a> &nbsp;/&nbsp;
+<a href="#certifications-and-achievements">Credentials</a> &nbsp;/&nbsp;
+<a href="#connect">Connect</a>
+</sub>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
+## About
 
-## 👩‍💻 About Me
+<img align="right" width="280" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="Animated illustration of a developer at a desk" />
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="coding illustration" />
+I'm an **MCA student specializing in Data Science** and an aspiring **Data Analyst** from Lucknow, India, with a BCA background. I enjoy turning raw data into clear answers: cleaning and querying it with Python and SQL, exploring it visually, and communicating the story through dashboards.
 
-I'm a **data-driven developer** who loves building systems where **design meets intelligence** — from predictive ML models to pixel-perfect web interfaces. I bring the same curiosity to neural architectures as I do to discovering a new indie track or anime series.
+Alongside analytics, I'm exploring **machine learning, deep learning and AI-powered applications**, and I like building small, practical apps that make data useful.
 
 ```yaml
 name: Geershati Saxena
-role: Data Scientist | AI Engineer | Python Developer
-location: India 🇮🇳
-education: BCA Graduate
+location: Lucknow, India
+education:
+  - MCA (Data Science), currently pursuing
+  - BCA, graduate
+focus: [Data Analysis, Data Visualization, Machine Learning, AI Applications]
 currently_learning: [Machine Learning, Deep Learning, NLP, Generative AI]
-side_interest: UI/UX Design & clean interfaces
-philosophy: "Turn raw data into real intelligence"
+outside_of_code: [UI/UX design, anime, music discovery, coffee]
 looking_for: [Internships, Collaborations, Open Source]
-fun_facts: [anime marathons 🎬, music discovery 🎵, coffee ☕ (best debugging fuel)]
 ```
+
+> Turn raw data into real intelligence.
+
 <br clear="right"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
 
-## 🛠️ Tech Stack
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Languages & Core Tools
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode,figma&theme=dark&perline=3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode,figma&theme=light&perline=3" />
-    <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode,figma&theme=light&perline=3" alt="Core tools icons" />
-  </picture>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧬 Data Science & Machine Learning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-E70488?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-4D77CF?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=lightgbm&logoColor=white" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/NLTK-2E8B57?style=flat-square&logo=python&logoColor=white" alt="NLTK" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Matplotlib-3670A0?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Plotly-7A76FF?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-### 📊 Visualization & BI
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/Dask-FC6E6B?style=flat-square&logo=dask&logoColor=white" alt="Dask" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-</p>
-
-</td>
-<td valign="top">
-
-### 🗄️ Databases & DevOps
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-6E7681?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-6E7681?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
-</td>
-</tr>
-</table>
-
-### 📈 Proficiency at a Glance
-
-| Language / Tool | Domain | Proficiency |
-|:---|:---|:---:|
-| 🐍 Python | Data Science & ML | ▰▰▰▰▰▰▰▰▰▱ 90% |
-| 🌐 HTML / CSS | Frontend Design | ▰▰▰▰▰▰▰▰▱▱ 85% |
-| 🗄️ SQL | Database Management | ▰▰▰▰▰▰▰▰▱▱ 85% |
-| ⚡ JavaScript | Interactive Web Apps | ▰▰▰▰▰▰▰▱▱▱ 75% |
-| 🔧 Other Tools | Scripting & Automation | ▰▰▰▰▰▰▰▱▱▱ 70% |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
-
-## 🚧 Currently Building
-
-<div align="center">
-
-| Project | Stack | Progress |
-|:--|:--|:--:|
-| 🤖 AI-Powered Web App | `Python` `Streamlit` `Scikit-Learn` | ▰▰▰▰▰▰▰▰▱▱ 75% |
-| 📊 Interactive Dashboard | `Plotly` `Pandas` `SQL` | ▰▰▰▰▰▰▰▱▱▱ 65% |
-| 🧠 Deep Learning Model | `TensorFlow` `NumPy` | ▰▰▰▰▰▱▱▱▱▱ 50% |
-| 🌐 Portfolio Website | `HTML` `CSS` `JavaScript` | ▰▰▰▰▰▰▰▰▰▱ 85% |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=geershatisaxena&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=geershatisaxena&theme=flat&no-frame=true&row=1&column=7&margin-w=10" />
-    <img src="https://github-profile-trophy.vercel.app/?username=geershatisaxena&theme=flat&no-frame=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
-  </picture>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
-
-## 📊 GitHub Analytics
+## GitHub Insights Dashboard
 
 <table>
 <tr>
 <td width="50%" align="center">
-
-**📈 Profile Summary**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=geershatisaxena&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=geershatisaxena&theme=default&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <img src="https://github-stats-extended.vercel.app/api?username=geershatisaxena&theme=default&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" width="100%" alt="GitHub stats" />
-</picture>
-
+<a href="https://github.com/geershatisaxena">
+<img src="https://github-stats-extended.vercel.app/api?username=geershatisaxena&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&ring_color=7C3AED&border_color=3B1F6E&border_radius=10" width="100%" alt="GitHub stats: stars, commits, pull requests, issues and rank" />
+</a>
 </td>
 <td width="50%" align="center">
-
-**🔥 Contribution Streak**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app?user=geershatisaxena&theme=tokyonight&hide_border=true&background=0D1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-eight.vercel.app?user=geershatisaxena&theme=default&hide_border=true&background=FFFFFF" />
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=geershatisaxena&theme=default&hide_border=true&background=FFFFFF" width="100%" alt="GitHub Streak" />
-</picture>
-
+<a href="https://github.com/geershatisaxena">
+<img src="https://streak-stats.demolab.com?user=geershatisaxena&background=0B0F1A&ring=FF2E97&fire=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=3B1F6E&border=3B1F6E" width="100%" alt="GitHub contribution streak: total contributions, current streak and longest streak" />
+</a>
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
-
-**🗂️ Top Languages (by repo)**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=default&hide_border=true&langs_count=10" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=default&hide_border=true&langs_count=10" width="100%" alt="Top languages" />
-</picture>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=geershatisaxena&theme=radical" width="100%" alt="GitHub profile summary: repositories, followers and contributions" />
 </td>
 <td width="50%" align="center">
-
-**💻 Languages (by commits)**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&hide=jupyter%20notebook&custom_title=Most%20Used%20Languages" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=default&hide_border=true&langs_count=10&hide=jupyter%20notebook&custom_title=Most%20Used%20Languages" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&theme=default&hide_border=true&langs_count=10&hide=jupyter%20notebook&custom_title=Most%20Used%20Languages" width="100%" alt="Languages by commit" />
-</picture>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-**📇 Profile Details**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=geershatisaxena&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=geershatisaxena&theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=geershatisaxena&theme=github" width="100%" alt="Profile details card" />
-</picture>
-
-</td>
-<td width="50%" align="center">
-
-**📊 Productive Time**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=geershatisaxena&theme=github_dark&utcOffset=5.5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=geershatisaxena&theme=github&utcOffset=5.5" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=geershatisaxena&theme=github&utcOffset=5.5" width="100%" alt="Productive time card" />
-</picture>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-**🗂️ Repos per Language**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=geershatisaxena&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=geershatisaxena&theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=geershatisaxena&theme=github" width="100%" alt="Repos per language" />
-</picture>
-
-</td>
-<td width="50%" align="center">
-
-**💻 Commits per Language**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=geershatisaxena&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=geershatisaxena&theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=geershatisaxena&theme=github" width="100%" alt="Commits per language" />
-</picture>
-
+<img src="https://github-profile-trophy.vercel.app/?username=geershatisaxena&theme=radical&no-frame=true&row=2&column=3&margin-w=8&margin-h=8" width="100%" alt="GitHub trophies earned" />
 </td>
 </tr>
 </table>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=geershatisaxena&theme=react-dark&hide_border=true&area=true&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=geershatisaxena&theme=github-compact&hide_border=true&area=true&bg_color=FFFFFF" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=geershatisaxena&theme=github-compact&hide_border=true&area=true&bg_color=FFFFFF" width="100%" alt="Contribution activity graph" />
-  </picture>
-</p>
-
-## 💻 LeetCode Stats
-
-<p align="center">
-  <a href="https://leetcode.com/u/geershati_saxena/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/geershati_saxena?theme=dark&font=Karma&ext=heatmap" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/geershati_saxena?theme=light&font=Karma&ext=heatmap" />
-      <img src="https://leetcard.jacoblin.cool/geershati_saxena?theme=light&font=Karma&ext=heatmap" alt="LeetCode stats card" />
-    </picture>
-  </a>
-</p>
-
-## 🐍 Contribution Snake
-
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-  </picture>
+<a href="https://github.com/geershatisaxena?tab=followers"><img src="https://img.shields.io/github/followers/geershatisaxena?style=flat-square&logo=github&logoColor=00F0FF&labelColor=0B0F1A&color=7C3AED&label=Followers" alt="GitHub followers" /></a>
+<a href="https://github.com/geershatisaxena?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-52-0B0F1A?style=flat-square&logo=github&logoColor=FF2E97&labelColor=0B0F1A" alt="Public repositories" /></a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
 
-## 🧠 Soft Skills
-
-<div align="center">
-
-<!-- Pill badges use their own background color, so they stay readable on any theme -->
-<img src="https://img.shields.io/badge/Leadership-6C63FF?style=for-the-badge" alt="Leadership" />
-<img src="https://img.shields.io/badge/Teamwork-00A88B?style=for-the-badge" alt="Teamwork" />
-<img src="https://img.shields.io/badge/Creativity-E4405F?style=for-the-badge" alt="Creativity" />
-<img src="https://img.shields.io/badge/Problem%20Solving-F7931E?style=for-the-badge" alt="Problem Solving" />
-<img src="https://img.shields.io/badge/Communication-0A66C2?style=for-the-badge" alt="Communication" />
-<img src="https://img.shields.io/badge/Adaptability-8250DF?style=for-the-badge" alt="Adaptability" />
-<img src="https://img.shields.io/badge/Time%20Management-D9534F?style=for-the-badge" alt="Time Management" />
-<img src="https://img.shields.io/badge/Critical%20Thinking-2E8B57?style=for-the-badge" alt="Critical Thinking" />
-<img src="https://img.shields.io/badge/Innovation-FFA116?style=for-the-badge&labelColor=000" alt="Innovation" />
-<img src="https://img.shields.io/badge/Continuous%20Learning-007ACC?style=for-the-badge" alt="Continuous Learning" />
-<img src="https://img.shields.io/badge/Networking-5B6EE1?style=for-the-badge" alt="Networking" />
-<img src="https://img.shields.io/badge/Collaboration-00C9A7?style=for-the-badge" alt="Collaboration" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
-
-## 💬 Dev Quote
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="Dev quote" />
-  </picture>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00C9A7,100:6C63FF&height=3&section=header" width="100%" alt="divider" />
-
-## 🌐 Let's Connect
-
-<!-- Simple Icons are recolored with brand colors, so they are visible on both light and dark backgrounds -->
-<div align="center">
+## Most Used Languages
 
 <table>
 <tr>
-<td align="center">
-<a href="https://geershatisaxena.vercel.app/" target="_blank">
-<img src="https://github.com/geershatisaxena/my-portfoli/blob/main/logo.svg" width="48" alt="Portfolio"/><br>
-<b></b>
+<td width="50%" align="center">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=geershatisaxena&layout=compact&langs_count=8&custom_title=Top%20Languages&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&border_color=3B1F6E&border_radius=10" width="100%" alt="Top languages across public repositories, by code size" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=geershatisaxena&theme=radical" width="100%" alt="Repositories per language" />
+</td>
+</tr>
+</table>
+
+<sub>Calculated by GitHub from public repositories. Jupyter Notebook files are counted by size, which can make it rank high for data work.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## LeetCode Dashboard
+
+<div align="center">
+<a href="https://leetcode.com/u/geershati_saxena/">
+<img src="https://leetcard.jacoblin.cool/geershati_saxena?theme=dark&ext=heatmap" alt="LeetCode stats for geershati_saxena: solved problems by difficulty, ranking and submission heatmap" />
+</a>
+<br/>
+<sub>If the card does not load, open the <a href="https://leetcode.com/u/geershati_saxena/">LeetCode profile</a> directly.</sub>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## Tech Stack
+
+<table>
+<tr>
+<td width="22%" valign="middle"><b>Programming</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-0B0F1A?style=flat-square&logo=python&logoColor=00F0FF" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-0B0F1A?style=flat-square&logo=mysql&logoColor=00F0FF" alt="SQL" />
+<img src="https://img.shields.io/badge/HTML-0B0F1A?style=flat-square&logo=html5&logoColor=00F0FF" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-0B0F1A?style=flat-square&logo=css3&logoColor=00F0FF" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-0B0F1A?style=flat-square&logo=javascript&logoColor=00F0FF" alt="JavaScript" />
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>Data Science</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pandas-0B0F1A?style=flat-square&logo=pandas&logoColor=FF2E97" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0B0F1A?style=flat-square&logo=numpy&logoColor=FF2E97" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-0B0F1A?style=flat-square&logo=python&logoColor=FF2E97" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-0B0F1A?style=flat-square&logo=python&logoColor=FF2E97" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Plotly-0B0F1A?style=flat-square&logo=plotly&logoColor=FF2E97" alt="Plotly" />
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>Analytics and Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Power%20BI-0B0F1A?style=flat-square&logo=powerbi&logoColor=7C3AED" alt="Power BI" />
+<img src="https://img.shields.io/badge/IBM%20Cognos-0B0F1A?style=flat-square&logo=ibm&logoColor=7C3AED" alt="IBM Cognos" />
+<img src="https://img.shields.io/badge/Google%20Sheets-0B0F1A?style=flat-square&logo=googlesheets&logoColor=7C3AED" alt="Google Sheets" />
+<img src="https://img.shields.io/badge/Jupyter-0B0F1A?style=flat-square&logo=jupyter&logoColor=7C3AED" alt="Jupyter Notebook" />
+<img src="https://img.shields.io/badge/Git-0B0F1A?style=flat-square&logo=git&logoColor=7C3AED" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0B0F1A?style=flat-square&logo=github&logoColor=7C3AED" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-0B0F1A?style=flat-square&logo=visualstudiocode&logoColor=7C3AED" alt="VS Code" />
+</td>
+</tr>
+<tr>
+<td valign="middle"><b>Exploring (ML and AI)</b></td>
+<td>
+<img src="https://img.shields.io/badge/Scikit--Learn-0B0F1A?style=flat-square&logo=scikitlearn&logoColor=C9D1D9" alt="Scikit-Learn" />
+<img src="https://img.shields.io/badge/TensorFlow-0B0F1A?style=flat-square&logo=tensorflow&logoColor=C9D1D9" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Keras-0B0F1A?style=flat-square&logo=keras&logoColor=C9D1D9" alt="Keras" />
+<img src="https://img.shields.io/badge/PyTorch-0B0F1A?style=flat-square&logo=pytorch&logoColor=C9D1D9" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging%20Face-0B0F1A?style=flat-square&logo=huggingface&logoColor=C9D1D9" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Streamlit-0B0F1A?style=flat-square&logo=streamlit&logoColor=C9D1D9" alt="Streamlit" />
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## Featured Projects
+
+Repository cards below pull the description and language straight from GitHub, so they always match each repo.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/geershatisaxena/Worldcup-Data-Analysis">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=geershatisaxena&repo=Worldcup-Data-Analysis&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=3B1F6E&border_radius=10" width="100%" alt="Repository card: Worldcup-Data-Analysis" />
 </a>
 </td>
-
-<td align="center">
-<a href="https://www.linkedin.com/in/geershati-saxena-8b915b306/" target="_blank">
-<img src="https://cdn-icons-png.flaticon.com/128/3536/3536505.png" width="48" alt="LinkedIn"/><br>
-<b>LinkedIn</b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://www.credly.com/users/geershati-saxena.4540b108" target="_blank">
-<img src="https://cdn.simpleicons.org/credly/FF6B00" width="48" alt="Credly"/><br>
-<b>Credly</b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://leetcode.com/u/geershati_saxena/" target="_blank">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="48" alt="LeetCode"/><br>
-<b></b>
+<td width="50%" align="center">
+<a href="https://github.com/geershatisaxena/data-science">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=geershatisaxena&repo=data-science&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=3B1F6E&border_radius=10" width="100%" alt="Repository card: data-science" />
 </a>
 </td>
 </tr>
-
 <tr>
-<td align="center">
-<a href="mailto:geershatisaxena110@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" alt="Gmail"/><br>
-<b></b>
+<td width="50%" align="center">
+<a href="https://github.com/geershatisaxena/GeerVibes">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=geershatisaxena&repo=GeerVibes&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=3B1F6E&border_radius=10" width="100%" alt="Repository card: GeerVibes" />
 </a>
 </td>
-
-<td align="center">
-<a href="mailto:geershatisaxena110@outlook.com">
-<img src="https://cdn-icons-png.flaticon.com/128/11893/11893321.png" width="48" alt="Outlook"/><br>
-<b></b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://instagram.com/geershati_saxena" target="_blank">
-<img src="https://cdn.simpleicons.org/instagram/E4405F" width="48" alt="Instagram"/><br>
-<b></b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://pinterest.com/geershati" target="_blank">
-<img src="https://cdn.simpleicons.org/pinterest/E60023" width="48" alt="Pinterest"/><br>
-<b></b>
+<td width="50%" align="center">
+<a href="https://github.com/geershatisaxena/tempestforge">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=geershatisaxena&repo=tempestforge&bg_color=0B0F1A&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=3B1F6E&border_radius=10" width="100%" alt="Repository card: tempestforge" />
 </a>
 </td>
 </tr>
 </table>
 
-</div>
+<!--
+  To add a live demo link under a card, add a line like this inside its <td>:
+  <br/><a href="https://your-demo-url">Live Demo</a>
+-->
+
+### In Progress
+
+| Project | Stack | Status |
+|:--|:--|:--|
+| AI-Powered Web App | `Python` `Streamlit` `Scikit-Learn` | In progress |
+| Interactive Dashboard | `Plotly` `Pandas` `SQL` | In progress |
+| Deep Learning Model | `TensorFlow` `NumPy` | In progress |
+| Portfolio Website | `HTML` `CSS` `JavaScript` | [Live](https://geershatisaxena.vercel.app/) |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## Contribution Activity
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3000&pause=1000&color=59D9C6&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Drop+a+star+if+something+resonates.;Open+to+collaborations%2C+internships+%26+meaningful+projects.;Let%27s+build+something+worthwhile+together." />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3000&pause=1000&color=5B4FE0&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Drop+a+star+if+something+resonates.;Open+to+collaborations%2C+internships+%26+meaningful+projects.;Let%27s+build+something+worthwhile+together." />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3000&pause=1000&color=5B4FE0&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Drop+a+star+if+something+resonates.;Open+to+collaborations%2C+internships+%26+meaningful+projects.;Let%27s+build+something+worthwhile+together." alt="Footer typing" />
-  </picture>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=geershatisaxena&bg_color=0B0F1A&color=00F0FF&line=FF2E97&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Contribution activity graph for the last 31 days" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geershatisaxena/geershatisaxena/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/geershatisaxena/geershatisaxena/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/geershatisaxena/geershatisaxena/output/github-contribution-grid-snake.svg" alt="Animated snake eating through the contribution calendar" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## Certifications and Achievements
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Verified Credentials**
+
+Certifications and digital badges are issued and verified on Credly.
+
+<a href="https://www.credly.com/users/geershati-saxena.4540b108/badges"><img src="https://img.shields.io/badge/View%20on%20Credly-0B0F1A?style=for-the-badge&logo=credly&logoColor=00F0FF" alt="View verified badges on Credly" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Education and Learning**
+
+- MCA (Data Science), currently pursuing
+- BCA, graduate
+- Learning: Machine Learning, Deep Learning, NLP, Generative AI
+
+</td>
+</tr>
+</table>
+
+<!--
+  Optional: list individual certifications here, each linked to its Credly badge page.
+  | Certification | Issuer | Verify |
+  |:--|:--|:--|
+  | Name | Issuer | [Credly](https://www.credly.com/badges/...) |
+-->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F0FF,50:7C3AED,100:FF2E97&height=2&section=header" width="100%" alt="" />
+
+## Connect
+
+<div align="center">
+
+<a href="https://geershatisaxena.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0F1A?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" /></a>
+<a href="https://github.com/geershatisaxena"><img src="https://img.shields.io/badge/GitHub-0B0F1A?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/geershati-saxena-8b915b306/"><img src="https://img.shields.io/badge/LinkedIn-0B0F1A?style=for-the-badge&logo=linkedin&logoColor=7C3AED" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/geershati_saxena/"><img src="https://img.shields.io/badge/LeetCode-0B0F1A?style=for-the-badge&logo=leetcode&logoColor=FF2E97" alt="LeetCode" /></a>
+<a href="https://www.credly.com/users/geershati-saxena.4540b108/"><img src="https://img.shields.io/badge/Credly-0B0F1A?style=for-the-badge&logo=credly&logoColor=FF2E97" alt="Credly" /></a>
+<a href="https://www.instagram.com/geershati_saxena/"><img src="https://img.shields.io/badge/Instagram-0B0F1A?style=for-the-badge&logo=instagram&logoColor=00F0FF" alt="Instagram" /></a>
+<a href="mailto:geershatisaxena110@gmail.com"><img src="https://img.shields.io/badge/Gmail-0B0F1A?style=for-the-badge&logo=gmail&logoColor=7C3AED" alt="Email via Gmail" /></a>
+
+<sub>
+Also: <a href="mailto:geershatisaxena110@outlook.com">Outlook</a> &nbsp;/&nbsp;
+<a href="https://pinterest.com/geershati">Pinterest</a> &nbsp;/&nbsp;
+<a href="https://www.snapchat.com/add/geershatisaxena">Snapchat</a>
+</sub>
+
 </div>
 
 <br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=140&section=footer&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:6C63FF,100:00C9A7&height=140&section=footer&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,50:6C63FF,100:00C9A7&height=140&section=footer&animation=fadeIn" alt="Footer wave" />
-  </picture>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=3500&pause=1000&color=00F0FF&background=0B0F1A&center=true&vCenter=true&width=640&height=40&lines=Open+to+internships%2C+collaborations+and+open+source.;Let%27s+build+something+worthwhile+together." alt="Closing message: open to internships, collaborations and open source" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=geershatisaxena&label=Profile+Views&color=7C3AED&labelColor=0B0F1A&style=for-the-badge" alt="Profile view counter" />
+<a href="#readme-top"><img src="https://img.shields.io/badge/Back%20to%20top-0B0F1A?style=for-the-badge&logo=github&logoColor=FF2E97" alt="Back to top" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,35:2D0A4E,70:7C3AED,100:FF2E97&height=140&section=footer&animation=twinkling" width="100%" alt="Animated footer wave" />
+
 </div>
