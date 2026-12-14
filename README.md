@@ -39,7 +39,7 @@ I'm an **MCA student specializing in Data Science** and an aspiring **Data Analy
 
 Alongside analytics, I'm exploring **machine learning, deep learning and AI-powered applications**, and I like building small, practical apps that make data useful.
 
-```yaml
+yaml
 name: Geershati Saxena
 location: Lucknow, India
 education:
@@ -49,7 +49,7 @@ focus: [Data Analysis, Data Visualization, Machine Learning, AI Applications]
 currently_learning: [Machine Learning, Deep Learning, NLP, Generative AI]
 outside_of_code: [UI/UX design, anime, music discovery, coffee]
 looking_for: [Internships, Collaborations, Open Source]
-```
+
 
 > Turn raw data into real intelligence.
 
