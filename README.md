@@ -249,7 +249,7 @@ Certifications and digital badges are issued and verified on Credly.
 **Education and Learning**
 
 - MCA (Data Science), currently pursuing
-- BCA, graduate
+- BCA (Data Science), graduate
 - Learning: Machine Learning, Deep Learning, NLP, Generative AI
 
 </td>
