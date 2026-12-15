@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,35:2D0A4E,70:7C3AED,100:FF2E97&height=240&section=header&text=GEERSHATI%20SAXENA&fontSize=50&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Data%20Science%20%7C%20Analytics%20%7C%20AI&descSize=18&descAlignY=58" width="100%" alt="Animated banner with the name Geershati Saxena" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F0FF&background=0B0F1A&center=true&vCenter=true&width=720&height=54&lines=MCA+Student+%7C+Data+Science;BCA+Graduate+%7C+Data+Science;Data+Science+Enthusiast;Aspiring+Data+Analyst;Python+Developer" alt="Typing animation: MCA Student, Data Science Enthusiast, Aspiring Data Analyst, Python Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F0FF&background=0B0F1A&center=true&vCenter=true&width=720&height=54&lines=MCA+Student+%7C+Data+Science;BCA+Graduate+%7C+Data+Science+Artificial+Intelligence;Data+Science+Enthusiast;Aspiring+Data+Analyst;Python+Developer" alt="Typing animation: MCA Student, Data Science Enthusiast, Aspiring Data Analyst, Python Developer" />
 
 <br/>
 
